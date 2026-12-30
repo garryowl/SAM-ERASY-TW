@@ -17,15 +17,6 @@ Remove stripes from multispectral field imagery in ENVI. The plugin detects road
 
 ![Numbered guide to the plugin controls](docs/run-en.png)
 
-| Step | Control | What to enter |
-|---|---|---|
-| 1 | Python.exe | Browse to the environment’s python.exe from the installation step. |
-| 2 | Input raster | Select a local multispectral raster with at least three bands. ENVI exports the selected image to a temporary TIFF for processing. |
-| 3 | Output folder | Choose a writable folder. Use a new folder for each image because output filenames are reused. |
-| 4 | Road RGB bands | Enter the red, green and blue band numbers for road detection, left to right. Check the band order in your image metadata. The default is **3, 2, 1**. Use three distinct numbers starting at 1. |
-| 5 | Stripe reference band | Select a band where stripes are clearly visible. The plugin uses it to estimate direction and spacing for correction across bands. The default is **1**. |
-| 6 | Run | Click **Run** and monitor the status line. Exporting the temporary TIFF can take a moment before progress appears. |
-
 The corrected image, **repaired_all_bands.tif**, opens in ENVI when processing finishes. The output folder also contains comparison images and **stats.json**. If processing fails, see **envi_pipeline.log** inside the runtime folder.
 
 ## Source and licenses
